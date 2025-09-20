@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Links / 聯絡我</title>
+  <style>
+    body {
+      font-family: "Microsoft JhengHei", Arial, sans-serif;
+      background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 35px 25px;
+      border-radius: 20px;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+      text-align: center;
+      width: 320px;
+      backdrop-filter: blur(5px);
+      animation: fadeIn 1s ease-in-out;
+    }
+    h1 {
+      margin-bottom: 20px;
+      font-size: 22px;
+      color: #333;
+    }
+    .btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin: 14px 0;
+      padding: 14px;
+      border-radius: 12px;
+      font-size: 18px;
+      color: white;
+      text-decoration: none;
+      transition: 0.25s;
+    }
+    .btn img {
+      width: 24px;
+      height: 24px;
+    }
+    .btn:hover {
+      transform: scale(1.07);
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    }
+    .whatsapp { background: #25D366; }
+    .line { background: #06C755; }
+    .telegram { background: #0088cc; }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>📱 Add me / 加我好友</h1>
+    <a class="btn whatsapp" href="https://wa.me/16263800803" target="_blank">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/whatsapp.svg" alt="WhatsApp"> WhatsApp
+    </a>
+    <a class="btn line" href="https://line.me/ti/p/sPTIPoUGsS" target="_blank">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/line.svg" alt="LINE"> LINE
+    </a>
+    <a class="btn telegram" href="https://t.me/176483798" target="_blank">
+      <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/telegram.svg" alt="Telegram"> Telegram
+    </a>
+  </div>
+</body>
+</html>
